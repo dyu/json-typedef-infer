@@ -120,9 +120,8 @@ checksum = "dea0c0405123bba743ee3f91f49b1c7cfb684eef0da0a50110f758ccf24cdff0"
 
 [[package]]
 name = "libmimalloc-sys"
-version = "0.1.33"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f4ac0e912c8ef1b735e92369695618dc5b1819f5a7bf3f167301a3ba1cea515e"
+version = "0.1.43"
+source = "git+https://github.com/dyu/mimalloc_rust.git?branch=legacy#64274bf3cc19e620fc1b66ae229452c9e2b5ac2a"
 dependencies = [
  "cc",
  "libc",
@@ -130,9 +129,8 @@ dependencies = [
 
 [[package]]
 name = "mimalloc"
-version = "0.1.37"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4e2894987a3459f3ffb755608bd82188f8ed00d0ae077f1edea29c068d639d98"
+version = "0.1.47"
+source = "git+https://github.com/dyu/mimalloc_rust.git?branch=legacy#64274bf3cc19e620fc1b66ae229452c9e2b5ac2a"
 dependencies = [
  "libmimalloc-sys",
 ]
